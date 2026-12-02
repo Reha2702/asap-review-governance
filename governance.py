@@ -1,1 +1,158 @@
-ZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IHJlCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcwoKaW1wb3J0IHBhbmRhcyBhcyBwZAoKCkFTUEVDVF9OQU1FUyA9IHsKICAgICJMb2NhdGlvbiNUcmFuc3BvcnRhdGlvbiI6ICLkvY3nva7kuqTpgJoiLAogICAgIkxvY2F0aW9uI0Rvd250b3duIjogIuWVhuWciOS+v+WIqSIsCiAgICAiTG9jYXRpb24jRWFzeV90b19maW5kIjogIuaYr+WQpuaYk+aJviIsCiAgICAiU2VydmljZSNRdWV1ZSI6ICLmjpLpmJ/nrYnkvY0iLAogICAgIlNlcnZpY2UjSG9zcGl0YWxpdHkiOiAi5pyN5Yqh5oCB5bqmIiwKICAgICJTZXJ2aWNlI1BhcmtpbmciOiAi5YGc6L2m5pyN5YqhIiwKICAgICJTZXJ2aWNlI1RpbWVseSI6ICLkuIroj5zpgJ/luqYiLAogICAgIlByaWNlI0xldmVsIjogIuS7t+agvOawtOW5syIsCiAgICAiUHJpY2UjQ29zdF9lZmZlY3RpdmUiOiAi5oCn5Lu35q+UIiwKICAgICJQcmljZSNEaXNjb3VudCI6ICLkvJjmg6DmtLvliqgiLAogICAgIkFtYmllbmNlI0RlY29yYXRpb24iOiAi6KOF5L+uIiwKICAgICJBbWJpZW5jZSNOb2lzZSI6ICLlmarlo7AiLAogICAgIkFtYmllbmNlI1NwYWNlIjogIuepuumXtCIsCiAgICAiQW1iaWVuY2UjU2FuaXRhcnkiOiAi5Y2r55SfIiwKICAgICJGb29kI1BvcnRpb24iOiAi6I+c6YePIiwKICAgICJGb29kI1Rhc3RlIjogIuWPo+WRsyIsCiAgICAiRm9vZCNBcHBlYXJhbmNlIjogIuiPnOWTgeWkluingiIsCiAgICAiRm9vZCNSZWNvbW1lbmQiOiAi6I+c5ZOB5o6o6I2QIiwKfQoKUklTS19QQVRURVJOUyA9IHsKICAgICLovrHpqoLmlLvlh7siOiByZS5jb21waWxlKHIi5Z6D5Zy+fOWCu1vpgLzmr5RdfOiEkeaui3zljrvmrbt85aaI55qEfOaTjeS9oHzmgbblv4Pmrbt86buR5bqXIiksCiAgICAi5bm/5ZGK5byV5rWBIjogcmUuY29tcGlsZSgKICAgICAgICByIuWKoCg/OuaIkXzlvq585b6u5L+hKXx2eHx25L+hfOiWh+S/oXzogZTns7soPzrnlLXor5185oiRKXzku6PnkIZ85YW86IGMfOWIt+WNlXwiCiAgICAgICAgciIoPzpxcXxRUSlbOu+8ml0/XHMqXGR7NSx9fDFbMy05XVxkezl9IgogICAgKSwKICAgICLpmpDnp4HogZTns7vmlrnlvI8iOiByZS5jb21waWxlKAogICAgICAgIHIiKD8655S16K+dfOaJi+acunzlvq7kv6F8dnh8cXF8UVEpWzrvvJpdP1xzKltBLVphLXowLTlfLV17NSx9fDFbMy05XVxkezl9IgogICAgKSwKfQoKR0VORVJJQ19URVhUID0gcmUuY29tcGlsZShyIl4o5aW9fOW+iOWlvXzkuI3plJl85LiA6IisfOW3rnzlvojlt6585ruh5oSPfOS4jea7oeaEj3zov5jooYx85Y+v5LulKVvvvIEh44CCLl0qJCIpClJFUEVBVEVEX0NIQVIgPSByZS5jb21waWxlKHIiKC4pXDF7NSx9IikKRVhDRVNTSVZFX1BVTkNUID0gcmUuY29tcGlsZShyIlsh77yBP++8n117NCx9IikKCgpAZGF0YWNsYXNzCmNsYXNzIEdvdmVybmFuY2VSZXN1bHQ6CiAgICBxdWFsaXR5X3Njb3JlOiBpbnQKICAgIHF1YWxpdHlfbGV2ZWw6IHN0cgogICAgcXVhbGl0eV9yZWFzb25zOiBzdHIKICAgIHJpc2tfbGV2ZWw6IHN0cgogICAgcmlza190eXBlczogc3RyCiAgICByaXNrX3JlYXNvbjogc3RyCiAgICBhdWRpdF9hY3Rpb246IHN0cgoKCmRlZiBkZXRlY3RfYXNwZWN0X2NvbHVtbnMoZGY6IHBkLkRhdGFGcmFtZSkgLT4gbGlzdFtzdHJdOgogICAgcmV0dXJuIFtjb2x1bW4gZm9yIGNvbHVtbiBpbiBBU1BFQ1RfTkFNRVMgaWYgY29sdW1uIGluIGRmLmNvbHVtbnNdCgoKZGVmIGFuYWx5emVfcmV2aWV3KHRleHQ6IG9iamVjdCwgcm93OiBwZC5TZXJpZXMsIGFzcGVjdF9jb2x1bW5zOiBsaXN0W3N0cl0pIC0+IEdvdmVybmFuY2VSZXN1bHQ6CiAgICBjb250ZW50ID0gIiIgaWYgcGQuaXNuYSh0ZXh0KSBlbHNlIHN0cih0ZXh0KS5zdHJpcCgpCiAgICBsZW5ndGggPSBsZW4oY29udGVudCkKICAgIG1lbnRpb25lZCA9IHN1bShyb3cuZ2V0KGNvbHVtbiwgLTIpICE9IC0yIGZvciBjb2x1bW4gaW4gYXNwZWN0X2NvbHVtbnMpCiAgICByZWFzb25zOiBsaXN0W3N0cl0gPSBbXQogICAgc2NvcmUgPSAzMAoKICAgIGlmIGxlbmd0aCA+PSAxMDA6CiAgICAgICAgc2NvcmUgKz0gMjIKICAgICAgICByZWFzb25zLmFwcGVuZCgi5L+h5oGv5YWF5YiGIikKICAgIGVsaWYgbGVuZ3RoID49IDQwOgogICAgICAgIHNjb3JlICs9IDE1CiAgICAgICAgcmVhc29ucy5hcHBlbmQoIumVv+W6pumAguS4rSIpCiAgICBlbGlmIGxlbmd0aCA+PSAxNToKICAgICAgICBzY29yZSArPSA4CiAgICBlbHNlOgogICAgICAgIHNjb3JlIC09IDEyCiAgICAgICAgcmVhc29ucy5hcHBlbmQoIuaWh+acrOi/h+efrSIpCgogICAgc2NvcmUgKz0gbWluKG1lbnRpb25lZCAqIDUsIDI1KQogICAgaWYgbWVudGlvbmVkID49IDM6CiAgICAgICAgcmVhc29ucy5hcHBlbmQoZiLopobnm5Z7bWVudGlvbmVkfeS4quS9k+mqjOe7tOW6piIpCiAgICBlbGlmIG1lbnRpb25lZCA9PSAwOgogICAgICAgIHNjb3JlIC09IDE1CiAgICAgICAgcmVhc29ucy5hcHBlbmQoIuacquW9ouaIkOaYjuehruWPjemmiOe7tOW6piIpCgogICAgaWYgcmUuc2VhcmNoKHIi5Zug5Li6fOS9huaYr3zkuI3ov4d85omA5LulfOWwpOWFtnzmr5TlpoJ86ICM5LiUfOiZveeEtnzlu7rorq585biM5pybIiwgY29udGVudCk6CiAgICAgICAgc2NvcmUgKz0gOAogICAgICAgIHJlYXNvbnMuYXBwZW5kKCLljIXlkKvljp/lm6DmiJblu7rorq4iKQogICAgaWYgcmUuc2VhcmNoKHIiXGQrKD86XC5cZCspPyg/OuWFg3zliIbpkp985bCP5pe2fOS6unzku7185qyhfOaKmCkiLCBjb250ZW50KToKICAgICAgICBzY29yZSArPSA2CiAgICAgICAgcmVhc29ucy5hcHBlbmQoIuWMheWQq+WPr+mqjOivgee7huiKgiIpCiAgICBpZiBHRU5FUklDX1RFWFQuZnVsbG1hdGNoKGNvbnRlbnQpOgogICAgICAgIHNjb3JlIC09IDIwCiAgICAgICAgcmVhc29ucy5hcHBlbmQoIuazm+WMluivhOS7tyIpCiAgICBpZiBSRVBFQVRFRF9DSEFSLnNlYXJjaChjb250ZW50KToKICAgICAgICBzY29yZSAtPSAxMgogICAgICAgIHJlYXNvbnMuYXBwZW5kKCLlrZfnrKbph43lpI0iKQoKICAgIHJpc2tfdHlwZXMgPSBbbmFtZSBmb3IgbmFtZSwgcGF0dGVybiBpbiBSSVNLX1BBVFRFUk5TLml0ZW1zKCkgaWYgcGF0dGVybi5zZWFyY2goY29udGVudCldCiAgICBpZiBSRVBFQVRFRF9DSEFSLnNlYXJjaChjb250ZW50KSBvciBFWENFU1NJVkVfUFVOQ1Quc2VhcmNoKGNvbnRlbnQpOgogICAgICAgIHJpc2tfdHlwZXMuYXBwZW5kKCLkvY7otKjngYzmsLQiKQoKICAgIGlmICLlub/lkYrlvJXmtYEiIGluIHJpc2tfdHlwZXMgb3IgIumakOengeiBlOezu+aWueW8jyIgaW4gcmlza190eXBlczoKICAgICAgICByaXNrX2xldmVsID0gIumrmOmjjumZqSIKICAgICAgICByaXNrX3JlYXNvbiA9ICLlkb3kuK3ogZTns7vmlrnlvI/miJbnq5nlpJblvJXmtYHop4TliJkiCiAgICBlbGlmICLovrHpqoLmlLvlh7siIGluIHJpc2tfdHlwZXM6CiAgICAgICAgcmlza19sZXZlbCA9ICLkuK3po47pmakiCiAgICAgICAgcmlza19yZWFzb24gPSAi5ZG95Lit5Lq66Lqr5pS75Ye75oiW5L6u6L6x6KGo6L6+6KeE5YiZIgogICAgZWxpZiAi5L2O6LSo54GM5rC0IiBpbiByaXNrX3R5cGVzOgogICAgICAgIHJpc2tfbGV2ZWwgPSAi5L2O6aOO6ZmpIgogICAgICAgIHJpc2tfcmVhc29uID0gIuWRveS4remHjeWkjeWtl+espuaIluW8guW4uOagh+eCueinhOWImSIKICAgIGVsc2U6CiAgICAgICAgcmlza19sZXZlbCA9ICLmraPluLgiCiAgICAgICAgcmlza19yZWFzb24gPSAi5pyq5ZG95Lit5b2T5YmN6aOO6Zmp6KeE5YiZIgoKICAgIHNjb3JlID0gbWF4KDAsIG1pbigxMDAsIHNjb3JlKSkKICAgIHF1YWxpdHlfbGV2ZWwgPSAi5LyY6LSoIiBpZiBzY29yZSA+PSA4NiBlbHNlICLlkIjmoLwiIGlmIHNjb3JlID49IDU1IGVsc2UgIuS9jui0qCIKCiAgICBpZiByaXNrX2xldmVsID09ICLpq5jpo47pmakiOgogICAgICAgIGFjdGlvbiA9ICLmi6bmiKrlubbkurrlt6XlpI3moLgiCiAgICBlbGlmIHJpc2tfbGV2ZWwgPT0gIuS4remjjumZqSI6CiAgICAgICAgYWN0aW9uID0gIuaKmOWPoOW5tuS6uuW3peWkjeaguCIKICAgIGVsaWYgcmlza19sZXZlbCA9PSAi5L2O6aOO6ZmpIiBvciBxdWFsaXR5X2xldmVsID09ICLkvY7otKgiOgogICAgICAgIGFjdGlvbiA9ICLpmY3mnYPmiJbmj5DphpLkv67mlLkiCiAgICBlbGlmIHF1YWxpdHlfbGV2ZWwgPT0gIuS8mOi0qCI6CiAgICAgICAgYWN0aW9uID0gIuaUvuihjOW5tuaOqOiNkCIKICAgIGVsc2U6CiAgICAgICAgYWN0aW9uID0gIuato+W4uOaUvuihjCIKCiAgICByZXR1cm4gR292ZXJuYW5jZVJlc3VsdCgKICAgICAgICBxdWFsaXR5X3Njb3JlPXNjb3JlLAogICAgICAgIHF1YWxpdHlfbGV2ZWw9cXVhbGl0eV9sZXZlbCwKICAgICAgICBxdWFsaXR5X3JlYXNvbnM9IuOAgSIuam9pbihyZWFzb25zKSBvciAi5Z+656GA5pyJ5pWI6K+E6K66IiwKICAgICAgICByaXNrX2xldmVsPXJpc2tfbGV2ZWwsCiAgICAgICAgcmlza190eXBlcz0i44CBIi5qb2luKGRpY3QuZnJvbWtleXMocmlza190eXBlcykpIG9yICLml6AiLAogICAgICAgIHJpc2tfcmVhc29uPXJpc2tfcmVhc29uLAogICAgICAgIGF1ZGl0X2FjdGlvbj1hY3Rpb24sCiAgICApCgoKZGVmIGVucmljaF9yZXZpZXdzKGRmOiBwZC5EYXRhRnJhbWUpIC0+IHBkLkRhdGFGcmFtZToKICAgIHJlc3VsdCA9IGRmLmNvcHkoKQogICAgdGV4dF9jb2x1bW4gPSBuZXh0KAogICAgICAgIChjb2x1bW4gZm9yIGNvbHVtbiBpbiAoInJldmlldyIsICJ0ZXh0IiwgImNvbnRlbnQiKSBpZiBjb2x1bW4gaW4gcmVzdWx0LmNvbHVtbnMpLAogICAgICAgIE5vbmUsCiAgICApCiAgICBpZiB0ZXh0X2NvbHVtbiBpcyBOb25lOgogICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoIuaVsOaNruS4reacquaJvuWIsOivhOiuuuaWh+acrOWIl++8iHJldmlldy90ZXh0L2NvbnRlbnTvvIkiKQoKICAgIGFzcGVjdHMgPSBkZXRlY3RfYXNwZWN0X2NvbHVtbnMocmVzdWx0KQogICAgYW5hbHl6ZWQgPSBbCiAgICAgICAgYW5hbHl6ZV9yZXZpZXcodGV4dCwgcm93LCBhc3BlY3RzKQogICAgICAgIGZvciB0ZXh0LCAoXywgcm93KSBpbiB6aXAocmVzdWx0W3RleHRfY29sdW1uXSwgcmVzdWx0Lml0ZXJyb3dzKCkpCiAgICBdCiAgICBleHRyYSA9IHBkLkRhdGFGcmFtZShbaXRlbS5fX2RpY3RfXyBmb3IgaXRlbSBpbiBhbmFseXplZF0sIGluZGV4PXJlc3VsdC5pbmRleCkKICAgIHJlc3VsdFsicmV2aWV3X3RleHQiXSA9IHJlc3VsdFt0ZXh0X2NvbHVtbl0uYXN0eXBlKHN0cikKICAgIHJldHVybiBwZC5jb25jYXQoW3Jlc3VsdCwgZXh0cmFdLCBheGlzPTEpCg==
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass
+
+import pandas as pd
+
+
+ASPECT_NAMES = {
+    "Location#Transportation": "位置交通",
+    "Location#Downtown": "商圈便利",
+    "Location#Easy_to_find": "是否易找",
+    "Service#Queue": "排队等位",
+    "Service#Hospitality": "服务态度",
+    "Service#Parking": "停车服务",
+    "Service#Timely": "上菜速度",
+    "Price#Level": "价格水平",
+    "Price#Cost_effective": "性价比",
+    "Price#Discount": "优惠活动",
+    "Ambience#Decoration": "装修",
+    "Ambience#Noise": "噪声",
+    "Ambience#Space": "空间",
+    "Ambience#Sanitary": "卫生",
+    "Food#Portion": "菜量",
+    "Food#Taste": "口味",
+    "Food#Appearance": "菜品外观",
+    "Food#Recommend": "菜品推荐",
+}
+
+RISK_PATTERNS = {
+    "辱骂攻击": re.compile(r"垃圾|傻[逼比]|脑残|去死|妈的|操你|恶心死|黑店"),
+    "广告引流": re.compile(
+        r"加(?:我|微|微信)|vx|v信|薇信|联系(?:电话|我)|代理|兼职|刷单|"
+        r"(?:qq|QQ)[:：]?\s*\d{5,}|1[3-9]\d{9}"
+    ),
+    "隐私联系方式": re.compile(
+        r"(?:电话|手机|微信|vx|qq|QQ)[:：]?\s*[A-Za-z0-9_-]{5,}|1[3-9]\d{9}"
+    ),
+}
+
+GENERIC_TEXT = re.compile(r"^(好|很好|不错|一般|差|很差|满意|不满意|还行|可以)[！!。.]*$")
+REPEATED_CHAR = re.compile(r"(.)\1{5,}")
+EXCESSIVE_PUNCT = re.compile(r"[!！?？]{4,}")
+
+
+@dataclass
+class GovernanceResult:
+    quality_score: int
+    quality_level: str
+    quality_reasons: str
+    risk_level: str
+    risk_types: str
+    risk_reason: str
+    audit_action: str
+
+
+def detect_aspect_columns(df: pd.DataFrame) -> list[str]:
+    return [column for column in ASPECT_NAMES if column in df.columns]
+
+
+def analyze_review(text: object, row: pd.Series, aspect_columns: list[str]) -> GovernanceResult:
+    content = "" if pd.isna(text) else str(text).strip()
+    length = len(content)
+    mentioned = sum(row.get(column, -2) != -2 for column in aspect_columns)
+    reasons: list[str] = []
+    score = 30
+
+    if length >= 100:
+        score += 22
+        reasons.append("信息充分")
+    elif length >= 40:
+        score += 15
+        reasons.append("长度适中")
+    elif length >= 15:
+        score += 8
+    else:
+        score -= 12
+        reasons.append("文本过短")
+
+    score += min(mentioned * 5, 25)
+    if mentioned >= 3:
+        reasons.append(f"覆盖{mentioned}个体验维度")
+    elif mentioned == 0:
+        score -= 15
+        reasons.append("未形成明确反馈维度")
+
+    if re.search(r"因为|但是|不过|所以|尤其|比如|而且|虽然|建议|希望", content):
+        score += 8
+        reasons.append("包含原因或建议")
+    if re.search(r"\d+(?:\.\d+)?(?:元|分钟|小时|人|份|次|折)", content):
+        score += 6
+        reasons.append("包含可验证细节")
+    if GENERIC_TEXT.fullmatch(content):
+        score -= 20
+        reasons.append("泛化评价")
+    if REPEATED_CHAR.search(content):
+        score -= 12
+        reasons.append("字符重复")
+
+    risk_types = [name for name, pattern in RISK_PATTERNS.items() if pattern.search(content)]
+    if REPEATED_CHAR.search(content) or EXCESSIVE_PUNCT.search(content):
+        risk_types.append("低质灌水")
+
+    if "广告引流" in risk_types or "隐私联系方式" in risk_types:
+        risk_level = "高风险"
+        risk_reason = "命中联系方式或站外引流规则"
+    elif "辱骂攻击" in risk_types:
+        risk_level = "中风险"
+        risk_reason = "命中人身攻击或侮辱表达规则"
+    elif "低质灌水" in risk_types:
+        risk_level = "低风险"
+        risk_reason = "命中重复字符或异常标点规则"
+    else:
+        risk_level = "正常"
+        risk_reason = "未命中当前风险规则"
+
+    score = max(0, min(100, score))
+    quality_level = "优质" if score >= 86 else "合格" if score >= 55 else "低质"
+
+    if risk_level == "高风险":
+        action = "拦截并人工复核"
+    elif risk_level == "中风险":
+        action = "折叠并人工复核"
+    elif risk_level == "低风险" or quality_level == "低质":
+        action = "降权或提醒修改"
+    elif quality_level == "优质":
+        action = "放行并推荐"
+    else:
+        action = "正常放行"
+
+    return GovernanceResult(
+        quality_score=score,
+        quality_level=quality_level,
+        quality_reasons="、".join(reasons) or "基础有效评论",
+        risk_level=risk_level,
+        risk_types="、".join(dict.fromkeys(risk_types)) or "无",
+        risk_reason=risk_reason,
+        audit_action=action,
+    )
+
+
+def enrich_reviews(df: pd.DataFrame) -> pd.DataFrame:
+    result = df.copy()
+    text_column = next(
+        (column for column in ("review", "text", "content") if column in result.columns),
+        None,
+    )
+    if text_column is None:
+        raise ValueError("数据中未找到评论文本列（review/text/content）")
+
+    aspects = detect_aspect_columns(result)
+    analyzed = [
+        analyze_review(text, row, aspects)
+        for text, (_, row) in zip(result[text_column], result.iterrows())
+    ]
+    extra = pd.DataFrame([item.__dict__ for item in analyzed], index=result.index)
+    result["review_text"] = result[text_column].astype(str)
+    return pd.concat([result, extra], axis=1)

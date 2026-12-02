@@ -1,1 +1,64 @@
-aW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgppbXBvcnQgcGFuZGFzIGFzIHBkCgpmcm9tIGdvdmVybmFuY2UgaW1wb3J0IEFTUEVDVF9OQU1FUwoKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50ClNPVVJDRSA9IFJPT1QgLyAiZGF0YSIgLyAicHJvY2Vzc2VkIiAvICJyZXZpZXdzX2VucmljaGVkLmNzdiIKREVTVElOQVRJT04gPSBST09UIC8gImRvY3MiIC8gImRhdGEuanNvbiIKCgpkZWYgbWFpbigpIC0+IE5vbmU6CiAgICBmcmFtZSA9IHBkLnJlYWRfY3N2KFNPVVJDRSkKICAgIGFzcGVjdHMgPSBbXQogICAgZm9yIGNvbHVtbiwgbGFiZWwgaW4gQVNQRUNUX05BTUVTLml0ZW1zKCk6CiAgICAgICAgaWYgY29sdW1uIGluIGZyYW1lOgogICAgICAgICAgICBhc3BlY3RzLmFwcGVuZCh7Im5hbWUiOiBsYWJlbCwgInZhbHVlIjogaW50KChmcmFtZVtjb2x1bW5dICE9IC0yKS5zdW0oKSl9KQogICAgYXNwZWN0cy5zb3J0KGtleT1sYW1iZGEgaXRlbTogaXRlbVsidmFsdWUiXSwgcmV2ZXJzZT1UcnVlKQoKICAgIHJpc2tfY291bnRzID0gZnJhbWVbInJpc2tfbGV2ZWwiXS52YWx1ZV9jb3VudHMoKQogICAgcXVhbGl0eV9jb3VudHMgPSBmcmFtZVsicXVhbGl0eV9sZXZlbCJdLnZhbHVlX2NvdW50cygpCiAgICBhY3Rpb25fY291bnRzID0gZnJhbWVbImF1ZGl0X2FjdGlvbiJdLnZhbHVlX2NvdW50cygpCiAgICBkaXN0cmlidXRpb25zID0gWwogICAgICAgIHsibmFtZSI6IGYi6aOO6ZmpIMK3IHtuYW1lfSIsICJ2YWx1ZSI6IGludCh2YWx1ZSl9CiAgICAgICAgZm9yIG5hbWUsIHZhbHVlIGluIHJpc2tfY291bnRzLml0ZW1zKCkKICAgIF0gKyBbCiAgICAgICAgeyJuYW1lIjogZiLotKjph48gwrcge25hbWV9IiwgInZhbHVlIjogaW50KHZhbHVlKX0KICAgICAgICBmb3IgbmFtZSwgdmFsdWUgaW4gcXVhbGl0eV9jb3VudHMuaXRlbXMoKQogICAgXQoKICAgIHNhbXBsZWQgPSAoCiAgICAgICAgZnJhbWUuZ3JvdXBieShbInJpc2tfbGV2ZWwiLCAicXVhbGl0eV9sZXZlbCJdLCBncm91cF9rZXlzPUZhbHNlKQogICAgICAgIC5hcHBseShsYW1iZGEgZ3JvdXA6IGdyb3VwLnNhbXBsZShtaW4obGVuKGdyb3VwKSwgMTAwKSwgcmFuZG9tX3N0YXRlPTIwMjYpKQogICAgICAgIC5yZXNldF9pbmRleChkcm9wPVRydWUpCiAgICApCiAgICByZXZpZXdzID0gc2FtcGxlZFsKICAgICAgICBbInJldmlld190ZXh0IiwgInN0YXIiLCAicXVhbGl0eV9zY29yZSIsICJxdWFsaXR5X2xldmVsIiwgInJpc2tfbGV2ZWwiLCAiYXVkaXRfYWN0aW9uIl0KICAgIF0uZmlsbG5hKCIiKS50b19kaWN0KG9yaWVudD0icmVjb3JkcyIpCgogICAgcGF5bG9hZCA9IHsKICAgICAgICAidG90YWwiOiBpbnQobGVuKGZyYW1lKSksCiAgICAgICAgInNhbXBsZV9zaXplIjogbGVuKHJldmlld3MpLAogICAgICAgICJtZXRyaWNzIjogewogICAgICAgICAgICAiZXhjZWxsZW50X3JhdGUiOiBmInsoZnJhbWVbJ3F1YWxpdHlfbGV2ZWwnXS5lcSgn5LyY6LSoJykubWVhbigpKTouMSV9IiwKICAgICAgICAgICAgInJpc2tfcmF0ZSI6IGYieyhmcmFtZVsncmlza19sZXZlbCddLm5lKCfmraPluLgnKS5tZWFuKCkpOi4xJX0iLAogICAgICAgICAgICAicmV2aWV3X3JlcXVpcmVkIjogaW50KGZyYW1lWyJhdWRpdF9hY3Rpb24iXS5zdHIuY29udGFpbnMoIuS6uuW3peWkjeaguCIpLnN1bSgpKSwKICAgICAgICB9LAogICAgICAgICJhc3BlY3RzIjogYXNwZWN0cywKICAgICAgICAiZGlzdHJpYnV0aW9ucyI6IGRpc3RyaWJ1dGlvbnMsCiAgICAgICAgImF1ZGl0X2FjdGlvbnMiOiBbeyJuYW1lIjogc3RyKGspLCAidmFsdWUiOiBpbnQodil9IGZvciBrLCB2IGluIGFjdGlvbl9jb3VudHMuaXRlbXMoKV0sCiAgICAgICAgIm9wdGlvbnMiOiB7CiAgICAgICAgICAgICJyaXNrcyI6IHNvcnRlZChmcmFtZVsicmlza19sZXZlbCJdLmRyb3BuYSgpLnVuaXF1ZSgpLnRvbGlzdCgpKSwKICAgICAgICAgICAgInF1YWxpdGllcyI6IHNvcnRlZChmcmFtZVsicXVhbGl0eV9sZXZlbCJdLmRyb3BuYSgpLnVuaXF1ZSgpLnRvbGlzdCgpKSwKICAgICAgICB9LAogICAgICAgICJyZXZpZXdzIjogcmV2aWV3cywKICAgIH0KICAgIERFU1RJTkFUSU9OLndyaXRlX3RleHQoanNvbi5kdW1wcyhwYXlsb2FkLCBlbnN1cmVfYXNjaWk9RmFsc2UsIHNlcGFyYXRvcnM9KCIsIiwgIjoiKSksIGVuY29kaW5nPSJ1dGYtOCIpCiAgICBwcmludChmIuWvvOWHuuWujOaIkO+8mntERVNUSU5BVElPTn3vvIzlhajph48ge2xlbihmcmFtZSk6LH0g5p2h77yM5qOA57Si5qC35pysIHtsZW4ocmV2aWV3cyk6LH0g5p2hIikKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg==
+import json
+from pathlib import Path
+
+import pandas as pd
+
+from governance import ASPECT_NAMES
+
+
+ROOT = Path(__file__).resolve().parent
+SOURCE = ROOT / "data" / "processed" / "reviews_enriched.csv"
+DESTINATION = ROOT / "docs" / "data.json"
+
+
+def main() -> None:
+    frame = pd.read_csv(SOURCE)
+    aspects = []
+    for column, label in ASPECT_NAMES.items():
+        if column in frame:
+            aspects.append({"name": label, "value": int((frame[column] != -2).sum())})
+    aspects.sort(key=lambda item: item["value"], reverse=True)
+
+    risk_counts = frame["risk_level"].value_counts()
+    quality_counts = frame["quality_level"].value_counts()
+    action_counts = frame["audit_action"].value_counts()
+    distributions = [
+        {"name": f"风险 · {name}", "value": int(value)}
+        for name, value in risk_counts.items()
+    ] + [
+        {"name": f"质量 · {name}", "value": int(value)}
+        for name, value in quality_counts.items()
+    ]
+
+    sampled = (
+        frame.groupby(["risk_level", "quality_level"], group_keys=False)
+        .apply(lambda group: group.sample(min(len(group), 100), random_state=2026))
+        .reset_index(drop=True)
+    )
+    reviews = sampled[
+        ["review_text", "star", "quality_score", "quality_level", "risk_level", "audit_action"]
+    ].fillna("").to_dict(orient="records")
+
+    payload = {
+        "total": int(len(frame)),
+        "sample_size": len(reviews),
+        "metrics": {
+            "excellent_rate": f"{(frame['quality_level'].eq('优质').mean()):.1%}",
+            "risk_rate": f"{(frame['risk_level'].ne('正常').mean()):.1%}",
+            "review_required": int(frame["audit_action"].str.contains("人工复核").sum()),
+        },
+        "aspects": aspects,
+        "distributions": distributions,
+        "audit_actions": [{"name": str(k), "value": int(v)} for k, v in action_counts.items()],
+        "options": {
+            "risks": sorted(frame["risk_level"].dropna().unique().tolist()),
+            "qualities": sorted(frame["quality_level"].dropna().unique().tolist()),
+        },
+        "reviews": reviews,
+    }
+    DESTINATION.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"导出完成：{DESTINATION}，全量 {len(frame):,} 条，检索样本 {len(reviews):,} 条")
+
+
+if __name__ == "__main__":
+    main()
